@@ -1,0 +1,17 @@
+*/venv
+*/.venv
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.gradle/
+gradle/
+build/
+gradlew
+gradlew.bat
+
+requests.json
+relatorio.png
+**/outputs/
+models/*.csv
